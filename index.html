@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phone Input Tool</title>
+
+    <link rel="stylesheet" href="/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="logo-container">
+                <img src="/logo.png" alt="Logo" class="logo-img">
+                <span class="logo-text">Phone Tool</span>
+            </a>
+        </header>
+
+        <main>
+            <div class="search-container">
+                <h1 class="title">Enter Phone Number</h1>
+
+                <div class="input-wrapper">
+                    <div class="input-group">
+                        <span class="country-code">+256</span>
+                        <input type="tel" id="phoneInput" placeholder="772000000" maxlength="9" autocomplete="off">
+                    </div>
+                </div>
+
+                <div class="terms-checkbox">
+                    <input type="checkbox" id="termsCheckbox">
+                    <label for="termsCheckbox">
+                        I agree to the <a href="/terms" target="_blank">Terms</a> and
+                        <a href="/disclaimer" target="_blank">Disclaimer</a>
+                    </label>
+                </div>
+
+                <div class="actions">
+                    <button id="submitBtn" class="btn primary">Submit</button>
+                </div>
+
+                <div id="statusArea" class="status-area hidden">
+                    <div class="status-item">
+                        <span class="label">Status:</span>
+                        <span id="statusText" class="value">Idle</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>© 2025 Phone Tool</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+
+</html>
